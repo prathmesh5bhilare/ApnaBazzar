@@ -7,7 +7,7 @@ const slides = [
     id: 1,
     tag: "CURATED COLLECTION",
     badge: "Special Launch Offer",
-    title: "Timeless Elegance & Radiant Beauty",
+    title: "Timeless Elegance & Radiant Beauty-updated",
     subtitle: "Discover handcrafted Kundan jewellery and dermatologist-approved cosmetics designed for every festive moment.",
     cta: "Explore Collection",
     to: "/products",
