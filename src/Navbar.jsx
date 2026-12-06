@@ -16,7 +16,7 @@ export default function Navbar() {
     <>
     <div className="topbar">Free delivery on orders above <b>₹999</b>. Use code <b>APNA10</b> for 10% off.</div>
     <header className="navbar">
-      <Link to="/" className="logo">Apna<span>Bazzar</span></Link>
+      <Link to="/" className="logo">Apna<span>Dukan</span></Link>
 
       <form className="search" onSubmit={handleSearch}>
         <input
